@@ -1,3 +1,9 @@
+## fumadocs-core@16.20.2
+
+### Titles of localized pages
+
+- Fix untitled localized pages taking their locale into the title named after their file, like `Getting started.fr`.
+
 ## fumadocs-core@16.20.1
 
 ### Optional page titles

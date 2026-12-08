@@ -1,3 +1,25 @@
+## @fumadocs/asyncapi@0.6.9
+
+### Correct AMQP virtual hosts in code samples
+
+- JavaScript and Python examples connect to the virtual host specified by the channel binding when the server URL already has a path.
+
+### Preserve every message type in Markdown exports
+
+- Markdown exports retain both payload schemas when two message names share the same suffix.
+
+### Preserve code fences in Markdown examples
+
+- AsyncAPI Markdown exports keep example payloads containing backtick fences in a single code block.
+
+### Preserve the WebSocket endpoint path
+
+- The playground and WebSocket code samples preserve a trailing slash in the server endpoint when there is no separate channel path.
+
+### Consistent generated page paths on Windows
+
+- Grouped AsyncAPI pages use the same relative paths on Windows and Unix.
+
 ## @fumadocs/asyncapi@0.6.8
 
 ### Python MQTT examples for IPv6 hosts

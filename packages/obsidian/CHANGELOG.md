@@ -1,3 +1,9 @@
+## fumadocs-obsidian@1.2.6
+
+### Preserve hashes in linked Obsidian headings
+
+- Markdown links resolve to the complete heading when its text contains `#`, such as `C# API`.
+
 ## fumadocs-obsidian@1.2.5
 
 ### Resolve percent-encoded heading links

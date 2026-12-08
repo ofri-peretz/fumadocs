@@ -1,3 +1,9 @@
+## fumadocs-mdx@16.0.2
+
+### Accept TypeScript assertions on static macro options
+
+- Literal macro options can use `as` and `satisfies` without failing during bundling.
+
 ## fumadocs-mdx@16.0.1
 
 ### Collections outside the Vite root

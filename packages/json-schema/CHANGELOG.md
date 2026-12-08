@@ -1,3 +1,13 @@
+## @fumadocs/json-schema@0.3.11
+
+### Keep declared fields in object examples
+
+- Examples with additional properties use names that do not overwrite declared fields.
+
+### Generate integers for fractional bounds
+
+- Integer examples stay within inclusive minimum and maximum bounds when a bound is fractional.
+
 ## @fumadocs/json-schema@0.3.10
 
 ### Shared schemas in unions
